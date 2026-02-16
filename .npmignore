@@ -1,0 +1,7 @@
+src/
+examples/
+tsconfig.json
+tsconfig.build.json
+test.ts
+.npmignore
+node_modules/

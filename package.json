@@ -1,0 +1,44 @@
+{
+  "name": "idotmatrix",
+  "version": "0.1.0",
+  "description": "TypeScript BLE client for iDotMatrix pixel displays (16x16, 32x32, 64x64)",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nailan/idotmatrix-ts"
+  },
+  "keywords": [
+    "idotmatrix",
+    "pixel",
+    "led",
+    "display",
+    "ble",
+    "bluetooth",
+    "noble",
+    "iot"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "example": "npx tsx examples/send-heart.ts"
+  },
+  "dependencies": {
+    "@abandonware/noble": "^1.9.2-25"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.5.0"
+  }
+}
